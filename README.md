@@ -50,24 +50,24 @@ Recommendation Agent → structured `KnowledgeAnswer` returned to the user.
 
 ## 2. Implementation checklist (assignment requirements)
 
-- ✅ **6 specialised agents**: Knowledge Search, Document Reader, Policy Expert,
+- **6 specialised agents**: Knowledge Search, Document Reader, Policy Expert,
   Meeting Memory, Knowledge Curator, Recommendation Agent
-- ✅ **5 tools**: `search_documents` (Gemini embeddings / RAG), `read_document`,
+- **5 tools**: `search_documents` (Gemini embeddings / RAG), `read_document`,
   `search_meeting_notes`, `check_document_freshness`, `flag_document_for_review`
-- ✅ **Agent handoffs**: router → specialist → Recommendation Agent
-- ✅ **Structured outputs**: `KnowledgeAnswer` pydantic model
+- **Agent handoffs**: router → specialist → Recommendation Agent
+- **Structured outputs**: `KnowledgeAnswer` pydantic model
   (`answer`, `sources`, `confidence`, `related_recommendation`)
-- ✅ **Human approval**: `flag_document_for_review` requires explicit y/n approval
+- **Human approval**: `flag_document_for_review` requires explicit y/n approval
   before it writes to the curator log
-- ✅ **RAG / knowledge retrieval**: semantic search via Gemini `gemini-embedding-001`,
+- **RAG / knowledge retrieval**: semantic search via Gemini `gemini-embedding-001`,
   with a local disk cache (`data/.embeddings_cache.json`) so unchanged documents
   are never re-embedded
-- ✅ **Session persistence**: `SQLiteSession` retains conversational context across
+- **Session persistence**: `SQLiteSession` retains conversational context across
   follow-up questions in interactive mode, without breaking single-shot mode
-- ✅ **Error handling & logging**: structured logging across `tools.py`/`main.py`;
+- **Error handling & logging**: structured logging across `tools.py`/`main.py`;
   verified to gracefully recover from a live API 404 and auto-retry on a 429
   rate limit without crashing the session
-- ✅ **Automated tests**: 16 pytest tests covering retrieval, freshness detection,
+- **Automated tests**: 16 pytest tests covering retrieval, freshness detection,
   agent/tool/handoff wiring, and structured-output validation — all run offline
   against mocked model calls
 
