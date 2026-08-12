@@ -1,0 +1,28 @@
+TITLE: Project Doc - Q3 Platform Migration (Project Phoenix)
+DOC_TYPE: PROJECT
+LAST_UPDATED: 2026-07-20
+OWNER: Engineering - Platform Team
+
+OVERVIEW
+Project Phoenix migrates the internal reporting platform from the legacy monolith
+to a microservices architecture on Kubernetes, to reduce deployment time and improve
+scalability ahead of the Q4 customer onboarding push.
+
+MILESTONES
+- M1 (Complete): Service boundary mapping and data model audit.
+- M2 (Complete): Auth service extracted and migrated to new stack.
+- M3 (In Progress): Reporting service migration - target completion Aug 30, 2026.
+- M4 (Not Started): Legacy monolith decommission - target Oct 15, 2026.
+
+RISKS
+1. Reporting service has tight coupling with the billing database; migration requires
+   a data sync layer to avoid downtime - owned by Platform Team, mitigation in progress.
+2. Q4 onboarding push may need to run in parallel with M3, risking resource contention.
+
+DECISIONS LOG
+- 2026-06-01: Team decided to use a strangler-fig pattern rather than a big-bang cutover
+  to reduce production risk.
+- 2026-07-05: Approved additional contractor support for M3 due to timeline pressure.
+
+STAKEHOLDERS
+Engineering Lead, VP Product (sponsor), Customer Success (impacted by Q4 timing).

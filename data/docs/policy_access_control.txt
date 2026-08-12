@@ -1,0 +1,26 @@
+TITLE: Policy - System Access Control
+DOC_TYPE: POLICY
+LAST_UPDATED: 2025-11-10
+OWNER: Security & IT
+
+PURPOSE
+Defines how employees are granted, reviewed, and revoked access to internal systems.
+
+ACCESS LEVELS
+- Level 1 (Basic): Email, Slack, HR portal - granted automatically on day 1.
+- Level 2 (Team Tools): Project management tools, shared drives - granted by manager
+  request via IT ticket, approved within 1 business day.
+- Level 3 (Sensitive Systems): Finance systems, customer data, production databases -
+  requires manager approval AND Security team sign-off. SLA: 3 business days.
+
+REVIEW CYCLE
+All Level 3 access is reviewed quarterly. Managers must reconfirm each direct report's
+access is still required; unconfirmed access is auto-revoked after 5 business days.
+
+OFFBOARDING
+All access must be revoked within 4 hours of an employee's last working day, initiated
+by HR's offboarding ticket and executed by IT.
+
+EXCEPTIONS
+Emergency access grants (e.g. incident response) may bypass standard SLA with VP-level
+approval, but must be logged and reviewed within 48 hours.

@@ -1,0 +1,25 @@
+TITLE: SOP - Employee Onboarding
+DOC_TYPE: SOP
+LAST_UPDATED: 2026-06-15
+OWNER: HR Operations
+
+PURPOSE
+This document describes the standard operating procedure for onboarding a new
+full-time employee, from offer acceptance to end of the first 30 days.
+
+PROCEDURE
+1. Offer acceptance triggers an onboarding ticket in the HR system within 24 hours.
+2. IT provisions laptop, email account, and Slack access 3 business days before start date.
+3. Manager assigns a 30-60-90 day plan and a peer buddy before day 1.
+4. Day 1: HR orientation session (company policies, benefits enrollment, security training).
+5. Week 1: Role-specific systems access is granted (see Access Control Policy for approval levels).
+6. Day 30: Manager conducts a check-in and submits an onboarding feedback form.
+7. Day 90: Probation review meeting; HR finalizes permanent employment status.
+
+ESCALATION
+If equipment or access is not provisioned by day 1, the manager should escalate to
+IT Helpdesk (Priority: High) and HR Operations lead.
+
+NOTES
+Remote employees follow the same procedure with equipment shipped 5 business days
+prior to start date instead of 3.

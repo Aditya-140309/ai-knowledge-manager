@@ -1,0 +1,53 @@
+[
+  {
+    "id": "MN-001",
+    "date": "2026-06-01",
+    "title": "Project Phoenix - Architecture Review",
+    "attendees": ["Engineering Lead", "VP Product", "Platform Team"],
+    "summary": "Team reviewed migration approach for the reporting service. Decided to use a strangler-fig pattern instead of a big-bang cutover to minimize production risk. Auth service migration (M2) confirmed complete and stable in production for 2 weeks.",
+    "decisions": [
+      "Use strangler-fig migration pattern for reporting service",
+      "M3 target completion set to Aug 30, 2026"
+    ],
+    "action_items": [
+      "Platform Team to design data sync layer for billing DB coupling - due Jun 15"
+    ]
+  },
+  {
+    "id": "MN-002",
+    "date": "2026-07-05",
+    "title": "Project Phoenix - Timeline Check-in",
+    "attendees": ["Engineering Lead", "VP Product", "Customer Success"],
+    "summary": "Discussed resourcing risk from Q4 onboarding push overlapping with M3 migration work. Approved bringing on contractor support to protect the Aug 30 deadline. Customer Success flagged that Q4 onboarding cannot slip.",
+    "decisions": [
+      "Approved additional contractor support for M3"
+    ],
+    "action_items": [
+      "Engineering Lead to finalize contractor SOW by Jul 15",
+      "Customer Success to share Q4 onboarding customer list by Jul 20"
+    ]
+  },
+  {
+    "id": "MN-003",
+    "date": "2026-07-22",
+    "title": "HR Ops - Remote Work Policy Review Kickoff",
+    "attendees": ["HR Operations Lead", "People Ops Analyst"],
+    "summary": "Noted that the Remote and Hybrid Work SOP is approaching its annual review deadline (last updated Sep 2025). Agreed to start the review cycle in August and gather feedback from managers on the hybrid 3+2 arrangement's effectiveness.",
+    "decisions": [],
+    "action_items": [
+      "People Ops Analyst to draft manager feedback survey by Aug 5",
+      "Schedule policy review meeting for last week of August"
+    ]
+  },
+  {
+    "id": "MN-004",
+    "date": "2026-04-10",
+    "title": "Finance - Expense Policy Clarification",
+    "attendees": ["Finance Lead", "HR Operations"],
+    "summary": "Finance clarified that the home office stipend for remote employees (INR 15,000) should be submitted through the standard Expense Portal, not a separate HR form, to keep a single audit trail. Also confirmed the two-level approval threshold for expenses above INR 25,000 remains unchanged.",
+    "decisions": [
+      "Home office stipend submissions must go through Expense Portal"
+    ],
+    "action_items": []
+  }
+]

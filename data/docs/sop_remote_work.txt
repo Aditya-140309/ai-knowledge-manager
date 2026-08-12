@@ -1,0 +1,25 @@
+TITLE: SOP - Remote and Hybrid Work
+DOC_TYPE: SOP
+LAST_UPDATED: 2025-09-01
+OWNER: HR Operations
+
+PURPOSE
+Describes the process for requesting and maintaining remote or hybrid work arrangements.
+
+PROCEDURE
+1. Employee submits a Remote Work Request via the HR portal, specifying arrangement
+   type (full remote, hybrid 3+2, hybrid 2+3) and justification.
+2. Manager reviews and approves/denies within 5 business days, considering role
+   requirements and team coverage needs.
+3. Approved arrangements are documented in the employee's HR record and reviewed
+   every 6 months.
+4. Employees must maintain core collaboration hours (10am-4pm local team time) and
+   attend mandatory in-person events (quarterly team offsites).
+
+EQUIPMENT
+Remote employees receive a one-time home office stipend of INR 15,000, requested
+through the Expense Portal (see Expense Reimbursement Policy for submission rules).
+
+NOTES
+This SOP was last reviewed 11 months ago and is due for its annual review; Knowledge
+Curator should flag for HR review.
